@@ -1,0 +1,31 @@
+.form-box {
+  background: white;
+  padding: 25px;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+
+.form-box h2 {
+  text-align: center;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+}
+
+.form-box button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  border: none;
+  color: white;
+  background: blue;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  background: darkblue;
+}
